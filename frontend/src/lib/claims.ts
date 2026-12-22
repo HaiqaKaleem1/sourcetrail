@@ -12,7 +12,7 @@ export const SOURCE_KINDS: KindMeta[] = [
   { value: 'article', label: 'Article', shortLabel: 'ARTICLE', color: '#B54B2B', soft: '#F5E3DC' },
   { value: 'study', label: 'Study', shortLabel: 'STUDY', color: '#22605B', soft: '#DFECE8' },
   { value: 'press_release', label: 'Press release', shortLabel: 'PRESS RELEASE', color: '#A8721F', soft: '#F4E8D2' },
-  { value: 'correction', label: 'Correction', shortLabel: 'CORRECTION', color: '#B54B2B', soft: '#EDE3EB' },
+  { value: 'correction', label: 'Correction', shortLabel: 'CORRECTION', color: '#714968', soft: '#EDE3EB' },
   { value: 'dataset', label: 'Data / archive', shortLabel: 'DATA / ARCHIVE', color: '#46617B', soft: '#E1E9F0' },
   { value: 'other', label: 'Other', shortLabel: 'OTHER', color: '#6B6A63', soft: '#EAE7DF' },
 ];
