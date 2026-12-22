@@ -168,7 +168,8 @@ Deleting a source removes its citation links, any claims from that source, and v
 │   │   ├── lib/             # graph layout, claim signals, formatting, tests
 │   │   ├── App.tsx
 │   │   ├── api.ts
-│   │   ├── styles.css
+│   │   ├── styles.css      # imports the stylesheet parts in styles/
+│   │   ├── styles/          # base, views, forms, drawer and responsive rules
 │   │   └── types.ts
 │   └── package.json
 ├── LICENSE
