@@ -36,7 +36,7 @@ flowchart LR
 | Tests | pytest + FastAPI TestClient, Vitest |
 | External services | None. No API keys, no sign-in, no cloud database. |
 
-All dependencies are free and open source. Direct dependency versions are pinned in `frontend/package.json` and `backend/requirements.txt`. Fonts and icons are bundled locally, so the app does not need a third-party CDN at runtime.
+All dependencies are free and open source. Direct dependency versions are pinned in `frontend/package.json` and `backend/requirements.txt`. `frontend/package-lock.json` pins every frontend package, including indirect dependencies. `npm ci` installs exactly those versions, so each setup gets the same frontend packages. Fonts and icons are bundled locally, so the app does not need a third-party CDN at runtime.
 
 ## Quick start (local demo)
 
@@ -50,7 +50,7 @@ source .venv/bin/activate          # Windows PowerShell: .venv\Scripts\Activate.
 pip install -r backend/requirements-dev.txt
 
 cd frontend
-npm install
+npm ci
 npm run build
 cd ..
 
@@ -75,6 +75,7 @@ uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000
 
 # Terminal 2
 cd frontend
+npm ci
 npm run dev
 ```
 
@@ -171,6 +172,7 @@ Deleting a source removes its citation links, any claims from that source, and v
 │   │   ├── styles.css      # imports the stylesheet parts in styles/
 │   │   ├── styles/          # base, views, forms, drawer and responsive rules
 │   │   └── types.ts
+│   ├── package-lock.json   # exact versions for npm ci
 │   └── package.json
 ├── LICENSE
 └── README.md
